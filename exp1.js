@@ -5,7 +5,7 @@ const app=express()
 
 PORT=3000
 app.get('/',(req,res)=>{
-res.send('hello')
+res.send('express server is running')
 })
 
 app.listen(PORT,()=>{
